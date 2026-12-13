@@ -67,7 +67,7 @@ c.ell(238,612,42,20,O); c.ell(362,612,42,20,O)      # paws
 c.line(385,560,470,520,O,26); c.line(470,520,455,450,O,24)  # tail up
 c.ell(300,205,62,14,(255,214,80))            # halo
 c.ell(300,205,44,8,(250,243,225))
-# wet paw raised? one paw with water drops
+# wet paw raised, dripping: the only evidence, and he denies everything
 for (x,y) in [(395,470),(412,495),(385,500)]: c.ell(x,y,7,11,(120,190,225))
 
 
